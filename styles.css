@@ -566,6 +566,8 @@ strong { color: var(--ink); font-weight: var(--w-regular); }
   letter-spacing: 0.02em;
   color: var(--ink-ghost);
 }
+/* Keep each requirement whole when the headline column wraps the longer floor. */
+.hero__req span { white-space: nowrap; }
 
 /* ---------- immersive sample gallery (shot on Oqra) ----------
    Native paging in the same 3:4 frame. Without JS only the first image shows;
